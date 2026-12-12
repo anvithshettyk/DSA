@@ -15,11 +15,7 @@ public:
         }
        }
 
-       if(max1==0 || max2==0)
-       {
-        return 0;
-       }
-
+      
        return 1LL*max1*max2*100000;
     }
 };
